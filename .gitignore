@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.pkl
+data/raw/
+data/
+
+# Model files
+!models/.gitkeep
+# Models
+models/
+*.h5
+*.pkl
+
+# Data
+data/
+*.csv
+
+# Env
+.env
+venv/
+# Logs
+logs/*.log
+*.log
+!logs/.gitkeep
+
+# API keys in config
+config.yaml
+SETUP_GUIDE.md
+WHAT_TO_EDIT.md
+START_HERE.txt
+Smart Urban Transit_ A Machine Learning System for Predicting London Traffic and Transit Delays.docx
+Smart Urban Transi1.docx
+PROJECT_SUMMARY.md
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# OS specific
+Thumbs.db
+.DS_Store
